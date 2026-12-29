@@ -31,6 +31,14 @@ I'm Azhar Ali. This is where I experiment with web development, interactive appl
 | Responsive interfaces | Game and controller prototypes | AI-assisted development |
 | Interactive experiences | Browser applications | Cloud deployment |
 
+## Featured web project
+
+### [MediaFlow Temp Mail](https://temp.mediaflowweb.shop/)
+
+A free, receive-only inbox for testing welcome emails and verification codes without signing up. Each browser session gets its own inbox. Messages expire daily at 19:00 UTC, so use sample data and keep account recovery emails in a permanent mailbox.
+
+**Try it with a signup form** — Copy the temporary address, send a test email from your own app, then check the subject and plain text in the same browser. If a message goes missing, the [delivery check](https://temp.mediaflowweb.shop/#delivery-test) helps isolate delivery issues. The [verification email preview](https://temp.mediaflowweb.shop/test-verification-emails/) shows how different code formats appear without sending real email.
+
 ## Project Experiments
 
 | Repository | Focus |
